@@ -1,1 +1,0 @@
-Fotoğraflarınızı bu klasöre kopyalayın. Ardından script.js içindeki CONFIG.galleryPhotos listesine dosya adlarını yazın.
